@@ -1,0 +1,153 @@
+pomatez> |-- builder-debug.yml
+pomatez> |-- linux-arm64-unpacked
+pomatez> |   |-- LICENSE.electron.txt
+pomatez> |   |-- LICENSES.chromium.html
+pomatez> |   |-- chrome-sandbox
+pomatez> |   |-- chrome_100_percent.pak
+pomatez> |   |-- chrome_200_percent.pak
+pomatez> |   |-- chrome_crashpad_handler
+pomatez> |   |-- icudtl.dat
+pomatez> |   |-- libEGL.so
+pomatez> |   |-- libGLESv2.so
+pomatez> |   |-- libffmpeg.so
+pomatez> |   |-- libvk_swiftshader.so
+pomatez> |   |-- libvulkan.so.1 -> /nix/store/ywgpx2qmc55r1jvqkha2jph6xp9lw88v-vulkan-loader-1.4.321.0/lib/libvulkan.so.1
+pomatez> |   |-- locales
+pomatez> |   |   |-- af.pak
+pomatez> |   |   |-- am.pak
+pomatez> |   |   |-- ar.pak
+pomatez> |   |   |-- bg.pak
+pomatez> |   |   |-- bn.pak
+pomatez> |   |   |-- ca.pak
+pomatez> |   |   |-- cs.pak
+pomatez> |   |   |-- da.pak
+pomatez> |   |   |-- de.pak
+pomatez> |   |   |-- el.pak
+pomatez> |   |   |-- en-GB.pak
+pomatez> |   |   |-- en-US.pak
+pomatez> |   |   |-- es-419.pak
+pomatez> |   |   |-- es.pak
+pomatez> |   |   |-- et.pak
+pomatez> |   |   |-- fa.pak
+pomatez> |   |   |-- fi.pak
+pomatez> |   |   |-- fil.pak
+pomatez> |   |   |-- fr.pak
+pomatez> |   |   |-- gu.pak
+pomatez> |   |   |-- he.pak
+pomatez> |   |   |-- hi.pak
+pomatez> |   |   |-- hr.pak
+pomatez> |   |   |-- hu.pak
+pomatez> |   |   |-- id.pak
+pomatez> |   |   |-- it.pak
+pomatez> |   |   |-- ja.pak
+pomatez> |   |   |-- kn.pak
+pomatez> |   |   |-- ko.pak
+pomatez> |   |   |-- lt.pak
+pomatez> |   |   |-- lv.pak
+pomatez> |   |   |-- ml.pak
+pomatez> |   |   |-- mr.pak
+pomatez> |   |   |-- ms.pak
+pomatez> |   |   |-- nb.pak
+pomatez> |   |   |-- nl.pak
+pomatez> |   |   |-- pl.pak
+pomatez> |   |   |-- pt-BR.pak
+pomatez> |   |   |-- pt-PT.pak
+pomatez> |   |   |-- ro.pak
+pomatez> |   |   |-- ru.pak
+pomatez> |   |   |-- sk.pak
+pomatez> |   |   |-- sl.pak
+pomatez> |   |   |-- sr.pak
+pomatez> |   |   |-- sv.pak
+pomatez> |   |   |-- sw.pak
+pomatez> |   |   |-- ta.pak
+pomatez> |   |   |-- te.pak
+pomatez> |   |   |-- th.pak
+pomatez> |   |   |-- tr.pak
+pomatez> |   |   |-- uk.pak
+pomatez> |   |   |-- ur.pak
+pomatez> |   |   |-- vi.pak
+pomatez> |   |   |-- zh-CN.pak
+pomatez> |   |   `-- zh-TW.pak
+pomatez> |   |-- pomatez
+pomatez> |   |-- resources
+pomatez> |   |   `-- app.asar
+pomatez> |   |-- resources.pak
+pomatez> |   |-- snapshot_blob.bin
+pomatez> |   |-- v8_context_snapshot.bin
+pomatez> |   `-- vk_swiftshader_icd.json
+pomatez> `-- linux-unpacked
+pomatez>     |-- LICENSE.electron.txt
+pomatez>     |-- LICENSES.chromium.html
+pomatez>     |-- chrome-sandbox
+pomatez>     |-- chrome_100_percent.pak
+pomatez>     |-- chrome_200_percent.pak
+pomatez>     |-- chrome_crashpad_handler
+pomatez>     |-- icudtl.dat
+pomatez>     |-- libEGL.so
+pomatez>     |-- libGLESv2.so
+pomatez>     |-- libffmpeg.so
+pomatez>     |-- libvk_swiftshader.so
+pomatez>     |-- libvulkan.so.1 -> /nix/store/ywgpx2qmc55r1jvqkha2jph6xp9lw88v-vulkan-loader-1.4.321.0/lib/libvulkan.so.1
+pomatez>     |-- locales
+pomatez>     |   |-- af.pak
+pomatez>     |   |-- am.pak
+pomatez>     |   |-- ar.pak
+pomatez>     |   |-- bg.pak
+pomatez>     |   |-- bn.pak
+pomatez>     |   |-- ca.pak
+pomatez>     |   |-- cs.pak
+pomatez>     |   |-- da.pak
+pomatez>     |   |-- de.pak
+pomatez>     |   |-- el.pak
+pomatez>     |   |-- en-GB.pak
+pomatez>     |   |-- en-US.pak
+pomatez>     |   |-- es-419.pak
+pomatez>     |   |-- es.pak
+pomatez>     |   |-- et.pak
+pomatez>     |   |-- fa.pak
+pomatez>     |   |-- fi.pak
+pomatez>     |   |-- fil.pak
+pomatez>     |   |-- fr.pak
+pomatez>     |   |-- gu.pak
+pomatez>     |   |-- he.pak
+pomatez>     |   |-- hi.pak
+pomatez>     |   |-- hr.pak
+pomatez>     |   |-- hu.pak
+pomatez>     |   |-- id.pak
+pomatez>     |   |-- it.pak
+pomatez>     |   |-- ja.pak
+pomatez>     |   |-- kn.pak
+pomatez>     |   |-- ko.pak
+pomatez>     |   |-- lt.pak
+pomatez>     |   |-- lv.pak
+pomatez>     |   |-- ml.pak
+pomatez>     |   |-- mr.pak
+pomatez>     |   |-- ms.pak
+pomatez>     |   |-- nb.pak
+pomatez>     |   |-- nl.pak
+pomatez>     |   |-- pl.pak
+pomatez>     |   |-- pt-BR.pak
+pomatez>     |   |-- pt-PT.pak
+pomatez>     |   |-- ro.pak
+pomatez>     |   |-- ru.pak
+pomatez>     |   |-- sk.pak
+pomatez>     |   |-- sl.pak
+pomatez>     |   |-- sr.pak
+pomatez>     |   |-- sv.pak
+pomatez>     |   |-- sw.pak
+pomatez>     |   |-- ta.pak
+pomatez>     |   |-- te.pak
+pomatez>     |   |-- th.pak
+pomatez>     |   |-- tr.pak
+pomatez>     |   |-- uk.pak
+pomatez>     |   |-- ur.pak
+pomatez>     |   |-- vi.pak
+pomatez>     |   |-- zh-CN.pak
+pomatez>     |   `-- zh-TW.pak
+pomatez>     |-- pomatez
+pomatez>     |-- resources
+pomatez>     |   `-- app.asar
+pomatez>     |-- resources.pak
+pomatez>     |-- snapshot_blob.bin
+pomatez>     |-- v8_context_snapshot.bin
+pomatez>     `-- vk_swiftshader_icd.json

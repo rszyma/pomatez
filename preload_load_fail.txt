@@ -1,0 +1,43 @@
+preload_load_fail.txt
+
+[1469177:1026/111050.154880:INFO:CONSOLE:2] "Unable to load preload script: /nix/store/8iiyadxia89qy9afwsxr8gj3kk3gpsg5-pomatez-1.8.0/share/pomatez/resources/app.asar/build/preload.js", source: node:electron/js2c/sandbox_bundle (2)
+
+in devtools:
+Unable to load preload script: /nix/store/8iiyadxia89qy9afwsxr8gj3kk3gpsg5-pomatez-1.8.0/share/pomatez/resources/app.asar/build/preload.js
+
+devtools inspect code
+
+ "./lib/sandboxed_renderer/preload.ts": (e, t, r) => {
+    "use strict";
+    var n = r("./node_modules/process/browser.js");
+    Object.defineProperty(t, "__esModule", {
+        value: !0
+    }),
+    t.createPreloadProcessObject = function createPreloadProcessObject() {
+        const e = new i.EventEmitter;
+        e.getProcessMemoryInfo = () => o.ipcRendererInternal.invoke("BROWSER_GET_PROCESS_MEMORY_INFO"),
+        Object.defineProperty(e, "noDeprecation", {
+            get: () => n.noDeprecation,
+            set(e) {
+                n.noDeprecation = e
+            }
+        });
+        const {hasSwitch: t} = n._linkedBinding("electron_common_command_line");
+        t("unsafely-expose-electron-internals-for-testing") && (e._linkedBinding = n._linkedBinding);
+        return e
+    }
+    ,
+    t.executeSandboxedPreloadScripts = function executeSandboxedPreloadScripts(e, t) {
+        for (const {filePath: r, contents: n, error: i} of t)
+            try {
+                if (n)
+                    runPreloadScript(e, n);
+                else if (i)
+                    throw i
+            } catch (e) {
+                console.error(`Unable to load preload script: ${r}`),
+                console.error(e),
+                o.ipcRendererInternal.send("BROWSER_PRELOAD_ERROR", r, e)
+            }
+    }
+    ;

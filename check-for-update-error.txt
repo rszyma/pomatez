@@ -1,0 +1,17 @@
+09:37:52.883 › Error: Error: ENOENT: no such file or directory, open '/nix/store/6rgwlw7snrjqcayvz599zlgkw2njgdbc-electron-unwrapped-37.6.1/libexec/electron/resources/app-update.yml'
+    at async open (node:internal/fs/promises:641:25)
+    at async Object.readFile (node:internal/fs/promises:1245:14)
+    at async AppImageUpdater.loadUpdateConfig (/nix/store/7qq1395lh1i588f3c6vzg9ffpk2ylq0q-pomatez-1.8.0/share/pomatez/resources/app.asar/node_modules/electron-updater/out/AppUpdater.js:388:31)
+    at async AppImageUpdater.getUpdateInfoAndProvider (/nix/store/7qq1395lh1i588f3c6vzg9ffpk2ylq0q-pomatez-1.8.0/share/pomatez/resources/app.asar/node_modules/electron-updater/out/AppUpdater.js:294:24)
+    at async AppImageUpdater.doCheckForUpdates (/nix/store/7qq1395lh1i588f3c6vzg9ffpk2ylq0q-pomatez-1.8.0/share/pomatez/resources/app.asar/node_modules/electron-updater/out/AppUpdater.js:312:24)
+(node:1274609) UnhandledPromiseRejectionWarning: Error: ENOENT: no such file or directory, open '/nix/store/6rgwlw7snrjqcayvz599zlgkw2njgdbc-electron-unwrapped-37.6.1/libexec/electron/resources/app-update.yml'
+    at async open (node:internal/fs/promises:641:25)
+    at async Object.readFile (node:internal/fs/promises:1245:14)
+    at async AppImageUpdater.loadUpdateConfig (/nix/store/7qq1395lh1i588f3c6vzg9ffpk2ylq0q-pomatez-1.8.0/share/pomatez/resources/app.asar/node_modules/electron-updater/out/AppUpdater.js:388:31)
+    at async AppImageUpdater.getUpdateInfoAndProvider (/nix/store/7qq1395lh1i588f3c6vzg9ffpk2ylq0q-pomatez-1.8.0/share/pomatez/resources/app.asar/node_modules/electron-updater/out/AppUpdater.js:294:24)
+    at async AppImageUpdater.doCheckForUpdates (/nix/store/7qq1395lh1i588f3c6vzg9ffpk2ylq0q-pomatez-1.8.0/share/pomatez/resources/app.asar/node_modules/electron-updater/out/AppUpdater.js:312:24)
+(Use `electron --trace-warnings ...` to show where the warning was created)
+
+
+
+(also the updater tries to download stuff I think? It needs to be disabled.)

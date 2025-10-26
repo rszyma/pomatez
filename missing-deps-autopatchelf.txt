@@ -1,0 +1,23 @@
+missing-deps-autopatchelf
+
+y-flac-1.5.0/lib:/nix/store/8b9srwwmrwmh1yl613cwwj7gydl87br6-gcc-14.3.0-libgcc/lib
+       > auto-patchelf: 15 dependencies could not be satisfied
+       > error: auto-patchelf could not satisfy dependency libffmpeg.so wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libnspr4.so wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libnss3.so wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libnssutil3.so wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libsmime3.so wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libatk-1.0.so.0 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libatk-bridge-2.0.so.0 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libcups.so.2 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libcairo.so.2 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libgtk-3.so.0 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libpango-1.0.so.0 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libXcomposite.so.1 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libXdamage.so.1 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libatspi.so.0 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > error: auto-patchelf could not satisfy dependency libxslt.so.1 wanted by /nix/store/1z9syivdbwn44izclr562gq87ap6n283-pomatez-1.8.0/bin/pomatez
+       > auto-patchelf failed to find all the required dependencies.
+       > Add the missing dependencies to --libs or use `--ignore-missing="foo.so.1 bar.so etc.so"`.
+       For full logs, run:
+         nix log /nix/store/yigy7yqn89n1v59xi1jmjq1qg1prvbza-pomatez-1.8.0.drv
